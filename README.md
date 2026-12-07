@@ -18,6 +18,7 @@ Le développement a été articulé autour de deux IDE complémentaires, chacun 
 
 > **Application de réseau social/messagerie instantanée réalisé sur Netbeans et Android Studio Code**  
 > Projet universitaire réalisé en BUT Réseaux & Télécommunications — IUT Belfort-Montbéliard (Université de Franche-Comté).
+> Image faite avec gemini
 
 ### 1. Apache NetBeans — Cœur Réseau & Prototype Swing
 * **Présentation :** IDE modulaire de référence pour le développement Java standard (SE).
